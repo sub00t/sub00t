@@ -3,6 +3,7 @@
 <!-- ================= TECH STACK ================= -->
 
 <img height="26" src="https://img.shields.io/badge/%20C++%20-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++" />
+<img height="26" src="https://img.shields.io/badge/%20Java%20-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java" />
 <img height="26" src="https://img.shields.io/badge/%20Python%20-3776AB?style=flat&logo=python&logoColor=white" alt="Python" />
 <img height="26" src="https://img.shields.io/badge/%20SQL%20-C47F22?style=flat&logo=databricks&logoColor=white" alt="SQL" />
 <img height="26" src="https://img.shields.io/badge/%20PostgreSQL%20-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL" />
