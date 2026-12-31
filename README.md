@@ -60,7 +60,7 @@
 <!-- LEFT COLUMN -->
 <td width="50%" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=sub00t&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&rank_icon=github&card_width=480" width="100%" alt="GitHub Statistics" />
+<img src="https://github-stats-extended.vercel.app/api?username=sub00t&show_icons=true&hide_border=true&theme=transparent&include_all_commits=true&rank_icon=github&card_width=480" width="100%" alt="GitHub Statistics" />
 
 <br>
 
@@ -74,19 +74,19 @@
 <td width="50%" valign="top">
 
 <!-- Languages -->
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sub00t&layout=compact&hide_border=true&theme=transparent&langs_count=6&card_width=480" width="100%" alt="Most Used Languages" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=sub00t&layout=compact&hide_border=true&theme=transparent&langs_count=6&card_width=480&count_private=true" width="100%" alt="Most Used Languages" />
 
 <!-- Featured Projects -->
 <h3 align="center">Featured Projects</h3>
 
 <a href="https://github.com/sub00t/Manual-Projects">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sub00t&repo=Manual-Projects&hide_border=true&theme=transparent" width="100%" alt="Manual Projects" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=sub00t&repo=Manual-Projects&hide_border=true&theme=transparent" width="100%" alt="Manual Projects" />
 </a>
 
 <!-- Second Featured Project (Coming Soon) -->
 <!--
 <a href="https://github.com/sub00t/REPOSITORY_NAME">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=sub00t&repo=REPOSITORY_NAME&hide_border=true&theme=transparent" width="100%" alt="Second Project" />
+  <img src="https://github-stats-extended.vercel.app/api/pin/?username=sub00t&repo=REPOSITORY_NAME&hide_border=true&theme=transparent" width="100%" alt="Second Project" />
 </a>
 -->
 
